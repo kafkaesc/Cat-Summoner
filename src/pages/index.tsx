@@ -14,7 +14,6 @@ export default function Home() {
 					Cat Summoner 🐱 the Next cat app, built by Jared Hettinger
 				</title>
 				<meta name="description" content="Make new friends. Call a cat by name, wait a few seconds, and see a photo of them appear. Collect new photos in your Catbook, stored locally in your browser." />
-				<meta name="viewport" content="width=device-width, initial-scale=1" />
 				<link rel="icon" href="/favicon.ico" />
 				{/* OpenGraph Meta Tags */}
 				<meta property="og:description" content="Make new friends. Call a cat by name, wait a few seconds, and see a photo of them appear. Collect new photos in your Catbook, stored locally in your browser." />
