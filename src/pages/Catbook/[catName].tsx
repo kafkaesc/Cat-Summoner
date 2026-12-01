@@ -35,7 +35,7 @@ export default function CatPage() {
 	const description = cn + "'s page on Cat Summoner";
 	const ogDescription = cn + "'s page on Cat Summoner";
 	const ogTitle = cn + ' 🐱 Cat Summoner';
-	const ogUrl = 'https://cat-summoner.com/Catbook/' + cn;
+	const ogUrl = 'https://www.cat-summoner.com/Catbook/' + cn;
 	const twDescription = cn + "'s page on Cat Summoner";
 	const twTitle = cn + ' 🐱 Cat Summoner';
 
@@ -46,7 +46,8 @@ export default function CatPage() {
 				<meta name="description" content={description} />
 				{/* OpenGraph Meta Tags */}
 				<meta property="og:description" content={ogDescription} />
-				<meta property="og:image" content="https://cat-summoner.com/ogp.png?v=2" />
+				<meta property="og:image" content="https://www.cat-summoner.com/ogp.png?v=2" />
+				<meta property="og:image:alt" content="A black and white cat sits in front of a dark night sky, he looks back toward the camera, the words Cat Summoner float in the foreground by his face" />
 				<meta property="og:image:height" content="630" />
 				<meta property="og:image:width" content="1200" />
 				<meta property="og:title" content={ogTitle} />
@@ -55,7 +56,7 @@ export default function CatPage() {
 				<meta name="twitter:card" content="summary_large_image" />
 				<meta name="twitter:creator" content="@_kafkaesc" />
 				<meta name="twitter:description" content={twDescription} />
-				<meta name="twitter:image" content="https://cat-summoner.com/twc.png?v=2" />
+				<meta name="twitter:image" content="https://www.cat-summoner.com/twc.png?v=2" />
 				<meta name="twitter:image:alt" content="A black and white cat sits in front of a dark night sky, he looks back toward the camera, the words Cat Summoner float in the foreground by his face" />
 				<meta name="twitter:site" content="@_kafkaesc" />
 				<meta name="twitter:title" content={twTitle} />

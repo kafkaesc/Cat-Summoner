@@ -3,9 +3,9 @@ import ConditionalLink from './ConditionalLink';
 
 it('Displays a link when boolean expression is true', () => {
 	render(
-		<ConditionalLink condition={2 + 2 == 4} link="https://cat-summoner.com">
+		<ConditionalLink condition={2 + 2 == 4} link="https://www.cat-summoner.com">
 			hello world
-		</ConditionalLink>
+		</ConditionalLink>,
 	);
 	const p = screen.getByText(/hello world/i);
 	expect(p).toBeInTheDocument();
@@ -15,9 +15,9 @@ it('Displays a link when boolean expression is true', () => {
 
 it('Displays normal text when boolean expression is false', () => {
 	render(
-		<ConditionalLink condition={2 + 2 == 5} link="https://cat-summoner.com">
+		<ConditionalLink condition={2 + 2 == 5} link="https://www.cat-summoner.com">
 			hello world
-		</ConditionalLink>
+		</ConditionalLink>,
 	);
 	const p = screen.getByText(/hello world/i);
 	expect(p).toBeInTheDocument();

@@ -4,6 +4,7 @@ export default function Document() {
 	return (
 		<Html lang="en">
 			<Head>
+				<meta property="og:site_name" content="Cat Summoner" />
 				<link
 					as="image"
 					href="/assets/images/grass-animated.svg"
