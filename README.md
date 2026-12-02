@@ -62,7 +62,7 @@ Every pull request to `main` or `aws`, and every push to `main`, runs these chec
 
 ### Performance
 
-Mobile Lighthouse scores for the cat-summoner.com home page, updated weekly by the [Lighthouse check](https://github.com/kafkaesc/cat-summoner/actions/workflows/lighthouse.yml). You can [run it yourself on PageSpeed Insights](https://pagespeed.web.dev/report?url=https://cat-summoner.com).
+Mobile Lighthouse scores for the cat-summoner.com home page, updated weekly by the [Lighthouse check](https://github.com/kafkaesc/cat-summoner/actions/workflows/lighthouse.yml). You can [run it yourself on PageSpeed Insights](https://pagespeed.web.dev/report?url=https://www.cat-summoner.com/).
 
 [![Performance](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/kafkaesc/cat-summoner/badges/performance.json)](https://github.com/kafkaesc/cat-summoner/actions/workflows/lighthouse.yml)
 [![Accessibility](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/kafkaesc/cat-summoner/badges/accessibility.json)](https://github.com/kafkaesc/cat-summoner/actions/workflows/lighthouse.yml)

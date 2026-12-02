@@ -17,6 +17,14 @@ beforeEach(() => {
 	localStorage.clear();
 });
 
+// isLoaded Test
+
+it('Has isLoaded return true once localStorage has been read', () => {
+	const { result } = renderHook(() => useCatbook());
+	const isLoaded = result.current.isLoaded;
+	expect(isLoaded).toBe(true);
+});
+
 // isEmpty Tests
 
 it('Has isEmpty return true when the catbook has no data', () => {

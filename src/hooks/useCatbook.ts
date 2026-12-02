@@ -9,7 +9,10 @@ interface CatbookData {
 }
 
 export function useCatbook() {
-	const [__catbookData, __setCatbookData] = useState<CatbookData>({});
+	// null until localStorage has been read after mount
+	const [__storedData, __setCatbookData] = useState<CatbookData | null>(null);
+	const __catbookData = __storedData ?? {};
+	const isLoaded = __storedData !== null;
 	const ls = useLocalStorage();
 
 	function clearCatbook() {
@@ -78,6 +81,7 @@ export function useCatbook() {
 		clearCatbook,
 		getCatbookDataFor,
 		isEmpty,
+		isLoaded,
 		unlockCatbookImage,
 	};
 }
