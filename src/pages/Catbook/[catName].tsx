@@ -54,6 +54,7 @@ export default function CatPage({ cat }: CatPageProps) {
 			<Head>
 				<title>{title}</title>
 				<meta name="description" content={description} />
+				<link rel="canonical" href={url} />
 				{/* OpenGraph Meta Tags */}
 				<meta property="og:description" content={description} />
 				<meta property="og:image" content="https://www.cat-summoner.com/ogp.png?v=2" />
