@@ -1,7 +1,16 @@
-import { useCats } from '@/hooks/useCats';
+import { getCatByName, useCats } from '@/hooks/useCats';
 
 it('Retrieves a cat by name', () => {
 	const { getCatByName } = useCats();
+	const cat = getCatByName('Lalo');
+
+	expect(cat).not.toBeNull();
+	expect(cat?.id).toBe(903);
+	expect(cat?.name).toBe('Lalo');
+	expect(cat?.subheadline).toMatch(/the cow cat/i);
+});
+
+it('Retrieves a cat by name without the hook', () => {
 	const cat = getCatByName('Lalo');
 
 	expect(cat).not.toBeNull();

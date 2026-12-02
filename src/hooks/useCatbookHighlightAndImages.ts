@@ -8,7 +8,7 @@ interface HighlightAndImages {
 }
 
 export function useCatbookHighlightAndImages() {
-	const { getCatbookDataFor } = useCatbook();
+	const { getCatbookDataFor, isLoaded } = useCatbook();
 	const { getImageDetails } = useCatImageDetails();
 
 	function getHighlightAndImages(name: string): HighlightAndImages | null {
@@ -61,5 +61,5 @@ export function useCatbookHighlightAndImages() {
 		return arr;
 	}
 
-	return { getHighlightAndImages };
+	return { getHighlightAndImages, isLoaded };
 }
