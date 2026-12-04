@@ -81,7 +81,7 @@ Cat Summoner meets [WCAG 2.2](https://www.w3.org/TR/WCAG22/) Level AA (self-asse
 
 ## 🤝 Collaboration
 
-Wow! You must really love cats. 🐱 I always welcome new collaborations so if this project strikes your fancy feel free to contact me on [Instagram](https://www.instagram.com/kafkaesc) or [X/Twitter](https://www.twitter.com/_kafkaesc) to discuss your ideas.
+Wow! You must really love cats. 🐱 I always welcome new collaborations so if this project strikes your fancy feel free to contact me on [Instagram](https://www.instagram.com/kafkaesc) to discuss your ideas.
 
 ## ⚖️ License
 
